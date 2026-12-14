@@ -1,0 +1,1 @@
+# Vizionary — email signature assets
